@@ -1,0 +1,68 @@
+*{
+
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+
+
+
+}
+
+
+.mainContainer{
+
+   display: flex;
+
+}
+
+
+.card-container{
+
+  background-color: aquamarine;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  justify-items: center;
+  gap:10px
+
+}
+.content{
+
+     width: 100px;
+     height: 100px;
+}
+
+
+.add-cart{
+  
+  background-color: rgb(164, 220, 189);
+  margin: 0 auto;
+  align-items: center;
+  justify-items: center;
+  padding: 70px;
+
+}
+
+
+.mainContainer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 70%; /* কার্ড সেকশন জায়গার ৭০ ভাগ নেবে */
+}
+
+.add-cart {
+  width: 25%; /* কার্ট সেকশন জায়গার ২৫ ভাগ নেবে এবং ডানপাশে থাকবে */
+  border-left: 2px solid #ccc;
+  padding-left: 15px;
+}
+
+
